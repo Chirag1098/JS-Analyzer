@@ -1,0 +1,2 @@
+**pycache**/ *.py\[cod\] mark1/ data/js_files/* reporting/reports/\*
+.vscode/ Thumbs.db .DS_Store

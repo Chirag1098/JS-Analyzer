@@ -1,0 +1,39 @@
+body{
+
+    font-family:Arial,sans-serif;
+
+    background:#eef2f7;
+
+}
+
+.login-container{
+
+    width:420px;
+
+    margin:100px auto;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:10px;
+
+    box-shadow:0 0 10px gray;
+
+}
+
+input{
+
+    width:100%;
+
+    padding:10px;
+
+    margin-bottom:15px;
+
+}
+
+button{
+
+    padding:10px 20px;
+
+}
